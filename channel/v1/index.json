@@ -1,0 +1,1486 @@
+{
+    "schema_version": 1,
+    "published_at": "2026-11-19T04:28:54+00:00",
+    "channel": "v1",
+    "modules": {
+        "apitokens": {
+            "current": {
+                "id": "apitokens",
+                "version": "0.1.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/apitokens-0.1.1.tar.gz",
+                "sha256": "08e327d6815a5622ecc0ac339837f28927fd0f0e3772a824eb055f7ecdced5a7",
+                "sig": "944287a8965b2cc406a51cd46704c1459ee0f34008b4a4ff305d1bb6f19a4bc3074090e2a833149b77b40b9cbf5325674302aee055828f5bf014d4dfd50e4c00",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/apitokens-0.1.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "apitokens",
+                "version": "0.1.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/apitokens-0.1.0.tar.gz",
+                "sha256": "946dc9aec4917a4733dfa8e48c509ab7e5f4d80cb286d2119521bb2dfde4d759",
+                "sig": "1302cfa42520849129475e29351e54f8496aee42cd158d39ba0ba4566509fe66538ad7b71192c33cbe37ac44d29aeebdf9106e34701ca1d74b9c208087ed1a0b",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/apitokens-0.1.0.CHANGELOG.md"
+                }
+            }
+        },
+        "asterisk": {
+            "current": {
+                "id": "asterisk",
+                "version": "1.0.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/asterisk-1.0.1.tar.gz",
+                "sha256": "4726ff161dc1b7208f8af629e1a80bbfbccd82f440bbcd92c30458028f300485",
+                "sig": "271e7fd21804e11aea15e7fce7232ec447d2fac2bf835eca821502391471cf9953428808c89cdf5990c19653fbc91bc384979685308305ff1958a27305aaaa06",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/asterisk-1.0.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "asterisk",
+                "version": "1.0.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/asterisk-1.0.0.tar.gz",
+                "sha256": "c8f0cc4652a658531cb74596f480b621f748ed95e54a0dfaa1e5c3d6ffaf7218",
+                "sig": "2348e51ebbb7c82390ccc0b943da9564931b74c189a583c9cfe54d40cff65010a10b60b49537ea8b3282ce283f2fe594f9c1c1167f9f57757b9d0f139d503905",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/asterisk-1.0.0.CHANGELOG.md"
+                }
+            }
+        },
+        "audit": {
+            "current": {
+                "id": "audit",
+                "version": "1.0.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/audit-1.0.1.tar.gz",
+                "sha256": "6f2a39d8ad2255d516d0c606a471e794b30c759c0eccf23523f72209de96cc8b",
+                "sig": "f687be428d7b13aa92bd13ab613a5f2fbb6b443fdabce7e1ce7f69f6e30c29ceada4faeb3e2e293f45b28ae43e31244aede5de47dd76e5132790ed6cf1754a0b",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/audit-1.0.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "audit",
+                "version": "1.0.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/audit-1.0.0.tar.gz",
+                "sha256": "e5955edb32b6a7ac7ccc2c49ded941c0aeb73bfc3a3ee4e9a6bce0cd8fe875ce",
+                "sig": "de8cf44263f044ce086470a0daecc39824648a369c2bbdeaeaffdaa16dc132f3da643204c5ff5a9f124432e69d366ae8be5c82113d72374cf1109edb2517580d",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/audit-1.0.0.CHANGELOG.md"
+                }
+            }
+        },
+        "auth": {
+            "current": {
+                "id": "auth",
+                "version": "1.0.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/auth-1.0.1.tar.gz",
+                "sha256": "e25a21af6eb8b600060fefda783ee94ca54da56de251b2b01b4c971ca652d796",
+                "sig": "89119b44862f48e1a3661c8b1561b22d5073197ce8642ecf9ab8070fa53b5376d8a77a094b60b18de37e1061deed0b59ed7c3c805e278732c8f1c3c87cc57907",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/auth-1.0.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "auth",
+                "version": "1.0.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/auth-1.0.0.tar.gz",
+                "sha256": "f74bf6925a93ec58f21038205a59bd291d2698056e1b1e468a3d1cbe4fd5c173",
+                "sig": "b440789dc1b2fb181700397c87234a2e981f536218869ba01ee526f53419aa4efd19f27e61ea685b7f7674ad967489a9d4c96e1825f9f911d26b91b83d7e120a",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/auth-1.0.0.CHANGELOG.md"
+                }
+            }
+        },
+        "businesshours": {
+            "current": {
+                "id": "businesshours",
+                "version": "0.1.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/businesshours-0.1.1.tar.gz",
+                "sha256": "20cff00c3bd34a3380c611752bd0201c0ba746929663698259ed7d4ddc9480ff",
+                "sig": "6f851c64e9acd965eb1b83013019b1e33ef1ea1d0703da3f999a1c9fdfced23121439f24e09359e64f3b4d93a01995963fd58e7e1be1560c06d53fdaf015c800",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/businesshours-0.1.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "businesshours",
+                "version": "0.1.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/businesshours-0.1.0.tar.gz",
+                "sha256": "7855d9c94347c8a0706b7637aa6f5b85f30118f74eb724abf598275ab8b15cd3",
+                "sig": "e90b6dd382afa26b662f4415696d545cd7f07ba54ac1c5fe537ff7524288658477477bc1a88a7da20bc55caebdc16d44470357f979fc4c0a53ca9e89e2f7ab03",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/businesshours-0.1.0.CHANGELOG.md"
+                }
+            }
+        },
+        "callingpolicy": {
+            "current": {
+                "id": "callingpolicy",
+                "version": "1.0.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/callingpolicy-1.0.1.tar.gz",
+                "sha256": "49f0d910733410376dd76a889b3b8e74014e30b85cf917a72fded1a9a72d0475",
+                "sig": "51430f93c5b56e99c7ecc713fe5032c350826fe37e816b84dd9d7e75ec83946d3c846d3013f768a7ae0a8d28259a3287f632c502f74facb4aa09c5d66576bf09",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/callingpolicy-1.0.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "callingpolicy",
+                "version": "1.0.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/callingpolicy-1.0.0.tar.gz",
+                "sha256": "9db01589cf768e9fea0caa471ad2b535a70feb961fd97c47e575e27a170118b7",
+                "sig": "f38428ec3094e294bd1555eae2a51caff7b046a375e084142914af3e59ae599ce1628ee350663754ce1398fed5739d9e94e5176eac207525a44fe7dfc0e7f10f",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/callingpolicy-1.0.0.CHANGELOG.md"
+                }
+            }
+        },
+        "captainshield": {
+            "current": {
+                "id": "captainshield",
+                "version": "1.0.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/captainshield-1.0.1.tar.gz",
+                "sha256": "ac1e0c828d859342d45d326d824077c82e7d8168a67902dd7cde6dd3fdb72090",
+                "sig": "9236815d48e34ef3a1df6da5843d359b2f73eceee36810d688cd25cc745398315beedf330522fc64a6da82a3c6cc80b3febf0538f7e7e302f6a978afedf29f0f",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/captainshield-1.0.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "captainshield",
+                "version": "1.0.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/captainshield-1.0.0.tar.gz",
+                "sha256": "430ed29e253874852a13ed019622a3c0c56ed97b220f0f7225422de22e86ba96",
+                "sig": "fb13ed4bfb638615b6ea258b1d9bc3299e5776921983bc3909a28313dfb5aedf461b97167b6c772e522d8cd57f06ab630e2aa02169462912562fef118b20670a",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/captainshield-1.0.0.CHANGELOG.md"
+                }
+            }
+        },
+        "captainsystem": {
+            "current": {
+                "id": "captainsystem",
+                "version": "0.1.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/captainsystem-0.1.1.tar.gz",
+                "sha256": "08497c9e4bbea9503cf5e3be2e178712730d5fb799a8c062e3814c099eefedae",
+                "sig": "1228facd24956792e2484e3b3ebc881f9996a2f623c0e621c15709048729ad6043cb08f1e333ad49bf7daceb3c0d548ab0484b64f9dbd681248acc54ed2ac60e",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/captainsystem-0.1.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "captainsystem",
+                "version": "0.1.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/captainsystem-0.1.0.tar.gz",
+                "sha256": "5ee079269ba4016c6bd6bec7b9b520773d7f9ac041d7542b889aec084d97335e",
+                "sig": "c4c7fe6a5a79792e999b6b657f810316d7b1a1bb4bdc5a448a148d14f1afa15e763ae3f7476effe4376b96d33d1fdd0a3d89d5157bf3331c86dace861647a407",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/captainsystem-0.1.0.CHANGELOG.md"
+                }
+            }
+        },
+        "cdr": {
+            "current": {
+                "id": "cdr",
+                "version": "1.0.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/cdr-1.0.1.tar.gz",
+                "sha256": "8302ceb309fff6542ef6955584165b8cb718f1606c2566a8821a73751219e795",
+                "sig": "0c3b188c04b3392d13329adcbc925d43133013198b4895231200c83236d853d52e19ab038f55771f4b045898d1fbba06a579eeed0adcfa92208c53a62e49b60e",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/cdr-1.0.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "cdr",
+                "version": "1.0.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/cdr-1.0.0.tar.gz",
+                "sha256": "41fb16711b2c61f70f9fc5d66779e5055f50f3d5b4a452198418e2940ae2e373",
+                "sig": "f033e555dc91739faaa37e743713099c66da64485793c679ef30bbbd3a0c0f12bc9289aea89955c1b40ce0d9106bf24118f96590fe7f917fe9893850d908980f",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/cdr-1.0.0.CHANGELOG.md"
+                }
+            }
+        },
+        "certs": {
+            "current": {
+                "id": "certs",
+                "version": "0.1.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/certs-0.1.1.tar.gz",
+                "sha256": "67e03b887b274711d2b930d095c15cb969ee658d8254afc8bdc747bc2af07a1c",
+                "sig": "18a49ada8be3224898c65da28cce04f10e4b7fe280218eae6b7646beeada1451ceecf3e58b5b9efde71e5aaefb633ce1b15c7952544ea98158bd5b329d691c03",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/certs-0.1.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "certs",
+                "version": "0.1.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/certs-0.1.0.tar.gz",
+                "sha256": "a28b3df3df9c18d202f370793be7276053f517408e1b1b1a751b5a5453d84670",
+                "sig": "0b7fe5de8012eb7bb83ee4d37865deb61b2426e0e11249bbe94da7cc8cc738f7d30a60097a09cc44af52c04a7b355f772c607767d4ed098f27606c865da2090a",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/certs-0.1.0.CHANGELOG.md"
+                }
+            }
+        },
+        "conferences": {
+            "current": {
+                "id": "conferences",
+                "version": "0.1.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/conferences-0.1.1.tar.gz",
+                "sha256": "23a1069754012add5515a613d4f1792c0dd157bc2fb02bb5ab370edfec608ea1",
+                "sig": "55c6ca6cd65e9ab8cbe3076306d7406364a0565eda063083caa7e4e9e44e743a2ac28a89404166f6526d667ffe5664c011cca05f9ff9c76426d4adb9ff54bc04",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/conferences-0.1.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "conferences",
+                "version": "0.1.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/conferences-0.1.0.tar.gz",
+                "sha256": "169d52c37d32734bd72031d5d8c4282634127d38e082cded471e47cf370bb655",
+                "sig": "100af8ac02d8b86868490889ac69619db2c2e612429278f21673dccb9dad4b49bc7bf49ec253936672e39b2b42632e3782473b00d7eab2153a337d65bc7d9a0f",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/conferences-0.1.0.CHANGELOG.md"
+                }
+            }
+        },
+        "core": {
+            "current": {
+                "id": "core",
+                "version": "1.0.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/core-1.0.1.tar.gz",
+                "sha256": "22914436dd25a2f6df4442f981e7e93eab3bb3dd63ceb753e6081ea135a8102e",
+                "sig": "e079c6aca3be6bf419b7a7283194c6d75d6f2479e8e5bdc07d92d3ac59175d61034b472dab85def3ceae0125be1f01c6cfc76c77b357862f38346319be91740e",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/core-1.0.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "core",
+                "version": "0.0.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/core-0.0.1.tar.gz",
+                "sha256": "743d54e3b74eccacbe835911f2260e3f2c75967dbb9997ffd50ed3ffce1d94d6",
+                "sig": "505c0aee30e362fd8932170d2207d50ed8753dee5f02b3a178a7578757d205d90ac2cc6d22fec0ea35ea3550916518b68a9469a973a34d5fdf26c1fd94b69106",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/core-0.0.1.CHANGELOG.md"
+                }
+            }
+        },
+        "devices": {
+            "current": {
+                "id": "devices",
+                "version": "1.0.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/devices-1.0.1.tar.gz",
+                "sha256": "7fe41c0c882b811755ba100e155b8d202ce67306ba0eadccc9c4e343c4ea354c",
+                "sig": "770acc9338f24cc6417e45e25cb7d3c0367bbe7e8e50b11cfba4a7ce59d9fa04e30f99c3edb77618655086c2967c1c49f126150f06650e45497762a5513ac10a",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/devices-1.0.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "devices",
+                "version": "1.0.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/devices-1.0.0.tar.gz",
+                "sha256": "e4d248e345f741f20bc27795555ea4e520180aee93f7467d15185124ee60fcce",
+                "sig": "7f8da99789b94a844e1a5a27f7af605faff6325025e8ca5b22b1f6c5cbd2fb9820faad2d298029de3305d7b3b5b2e17f471062c070302593a1835548687db809",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/devices-1.0.0.CHANGELOG.md"
+                }
+            }
+        },
+        "directory": {
+            "current": {
+                "id": "directory",
+                "version": "0.1.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/directory-0.1.1.tar.gz",
+                "sha256": "6a1283635c054347241bf9f1dfca0ce094d5b7ba9cae85d242cb4a1a0fadcc3e",
+                "sig": "f043973bf84ca31d44e24bd1694b3e43618e2ca70b8189b78a46a91749aa2a14f31a7263caa59976cd62d28287f626e0741ed5967adee19d998583fd64417307",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/directory-0.1.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "directory",
+                "version": "0.1.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/directory-0.1.0.tar.gz",
+                "sha256": "a46671c98851209ee7aa54966e74146fd5b360ed6c9a41c3a17d644ff59258d8",
+                "sig": "d628ec26214ff9228e8ccd21328a0852dc87598d157ab4d9eeba47ededaa3eee042aa7e39b29b07bf6a6b9d63e7b6fe16c79db5364947ad8ddbe1cf193c7d00d",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/directory-0.1.0.CHANGELOG.md"
+                }
+            }
+        },
+        "endpointwatch": {
+            "current": {
+                "id": "endpointwatch",
+                "version": "1.0.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/endpointwatch-1.0.1.tar.gz",
+                "sha256": "fdae7ba2bfdd6988478520dba5367fd232f6f4044662554323bcf30bfceb0ab9",
+                "sig": "3e8e409aedb2edb29df23c6aab433ede875b243dd52fc07e8a4e764670fa49f173c866bced5053ed5e5249a96d5486fd83154c7c72d1f82a3682a559753b040e",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/endpointwatch-1.0.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "endpointwatch",
+                "version": "1.0.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/endpointwatch-1.0.0.tar.gz",
+                "sha256": "e999a19ac0999c26580a583b9a8ef68da8e63902a8636a080ed61bca8e2bde10",
+                "sig": "4b0b726b6d35a61a8012bce8f292b817f6503223e9acf623e2c90cce03d6ac13ee48e994e64f28c8d85ec7aa9c59ba1025bd4085e04b8985d3f0a9bea56ac70c",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/endpointwatch-1.0.0.CHANGELOG.md"
+                }
+            }
+        },
+        "extensions": {
+            "current": {
+                "id": "extensions",
+                "version": "1.0.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/extensions-1.0.1.tar.gz",
+                "sha256": "cebe485b6131e8b33cdc63fe75327256260758f198dcc268fb29ddc782ec5d85",
+                "sig": "177cee8d6905409a324987823784f9df66a1cf3dbcc7c47d84959b3abb92cfd713399a7b7900229fb68496a5b273bafdb63beb6e8b29459a4d4bcb463ec7ca0c",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/extensions-1.0.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "extensions",
+                "version": "1.0.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/extensions-1.0.0.tar.gz",
+                "sha256": "cb22fa41394ec343ed541eec899911481a5ab1df795d15d58ae8b172c03de959",
+                "sig": "7f61ba5e53ab434dde25cd9068c5c71a7577794158b3af5dbaa65c0a1083c7037b08a00610fc50a03fd43230063d5b00c8bdcf7b67394e77c8e260b5d5165501",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/extensions-1.0.0.CHANGELOG.md"
+                }
+            }
+        },
+        "featurecodes": {
+            "current": {
+                "id": "featurecodes",
+                "version": "1.0.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/featurecodes-1.0.1.tar.gz",
+                "sha256": "771cb7c4b7fbba786ad1a1200a7ec6617bbe9cdc3dbef852726acbb3dfc83b3c",
+                "sig": "dbc88f5e54329810c31d558203fb042eb39717d4b009ad15bb16aad461ae706c56ac9223fb8ca25913d668b2993c7b23eb13aabcfeafa3c1863b5cc87edf350b",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/featurecodes-1.0.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "featurecodes",
+                "version": "1.0.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/featurecodes-1.0.0.tar.gz",
+                "sha256": "6eef8e86ab1c4004df7dd903ca15a87744fdca661c8a97c41c552bf2a98db806",
+                "sig": "b14f8bd6052653c10f9909119694921b823f99bd3734e8ac6158e831ac0b20ae5e780b1fe7da129d0aaf56ed98683b09d53056ba41889e44f1779aad31c1180a",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/featurecodes-1.0.0.CHANGELOG.md"
+                }
+            }
+        },
+        "groups": {
+            "current": {
+                "id": "groups",
+                "version": "1.0.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/groups-1.0.1.tar.gz",
+                "sha256": "ac4d50239113dbaf43378762a012ce4ee9dc22d11b3f9375c8ec699521679092",
+                "sig": "dbeda638c759a007573bb9874803e33d754c8ae4c118f7545aab79f4c4b9c9488211f15996485847001dc630d8427636d609907de54e73da9b62189000fec905",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/groups-1.0.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "groups",
+                "version": "1.0.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/groups-1.0.0.tar.gz",
+                "sha256": "34c86b086d4fbfc3f324d728a2fbe6c4413e990835b93667664389fc5770f792",
+                "sig": "e0b77aad0764ba907d22000b229c8e5ead61983d6f196695e32d99f512618c107449b8ad5bb58552d7b6bd298b70ec6124e7d246fe62b51ada48754f99020f0a",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/groups-1.0.0.CHANGELOG.md"
+                }
+            }
+        },
+        "inbound": {
+            "current": {
+                "id": "inbound",
+                "version": "1.0.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/inbound-1.0.1.tar.gz",
+                "sha256": "36589cfab43c59cf6a5b6cade7dc637f28d0e2aebc3f1e2ef8fa36a9a12ca76e",
+                "sig": "9197ebfe90df2ce88ca75be9a87d5c9dc251b0df9e11f390f0684cda53bfda821d0293d564c13bfe3fc09dc2e01dc9e177ed196379b706e59baa96da3e70db0b",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/inbound-1.0.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "inbound",
+                "version": "1.0.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/inbound-1.0.0.tar.gz",
+                "sha256": "c86ccb78e052706ef7b196d1e51bdce2474b5762cb2c85bf65cbfcf722c1fd0b",
+                "sig": "e3119d7fbfd0301cc530fdb23a796deed6548c88e78643af12867b4f29109d28008b9c27c24dfd35983d6bf93d41a5d6cff5c9535080ffbaf4c9a9c02ec73101",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/inbound-1.0.0.CHANGELOG.md"
+                }
+            }
+        },
+        "ivr": {
+            "current": {
+                "id": "ivr",
+                "version": "0.1.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/ivr-0.1.1.tar.gz",
+                "sha256": "bd2ad2705a0a88beeb1ba579d9af60119f45909898b967f34939df32c48e4bb8",
+                "sig": "b55925b4a61b313809868e611f8d195af7cb6c5f2ac3abf1e70acadea9b89e163d1cbf92a41caf702f0f82bf96b65fc3d2bb143d7972eeaabbd763f3a4bab80d",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/ivr-0.1.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "ivr",
+                "version": "0.1.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/ivr-0.1.0.tar.gz",
+                "sha256": "d41cc362221435f003412b09691aec4f3f378b0e3dfe36a720b583ea466d6506",
+                "sig": "a63c8ca537370b9bbe4cd5f059851c844a41038cf8ed50d97257326d24534452a0ade3acf48c3ec4a54d281e418467bfa3f7cf2d1ae2081a2e68d302fccb9800",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/ivr-0.1.0.CHANGELOG.md"
+                }
+            }
+        },
+        "logs": {
+            "current": {
+                "id": "logs",
+                "version": "0.1.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/logs-0.1.1.tar.gz",
+                "sha256": "b4ec1ec59677ed50a5e89f634b06aba9aad8060f9cb5435596652977b907224f",
+                "sig": "64f259b266eaece03e331535c0bd97fe1c2477dbb92c778d00e6f4910fda834e1a2cb9ae86b6f60a0703d4a9e2ff89d5ce60c478033347f3b1be2a3d58fbf104",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/logs-0.1.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "logs",
+                "version": "0.1.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/logs-0.1.0.tar.gz",
+                "sha256": "b5df3c3c66775e463ccda9b218adff1f13214b2f19d67f0a8191f1554f0955df",
+                "sig": "b7558f0affc00ded21be8f6571868e3b7dabee8bb4a8b7c7b9ddeb8ca915133efe927b5c28fb9afd21c6e64bf59761fc91fa2cc8f0d5d6c13be3227f54d09100",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/logs-0.1.0.CHANGELOG.md"
+                }
+            }
+        },
+        "moh": {
+            "current": {
+                "id": "moh",
+                "version": "0.1.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/moh-0.1.1.tar.gz",
+                "sha256": "3d583c24da349e825ea1decc9aac8bd0c6449f219ba225b5fdf1f6e38bf37726",
+                "sig": "7d7dfd96d9fdc7775c6663cd1899aae877224dbc622510f5dc7dbb8cebb10b3bf6f077c2e1a53a62d927ea28b0dda8b10b1977d4d4d77d0c4d26841bdd52320e",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/moh-0.1.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "moh",
+                "version": "0.1.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/moh-0.1.0.tar.gz",
+                "sha256": "04f8e05fe8efe717d23d3f8056becad65da83981f153835f29222bd53260fd69",
+                "sig": "d43b310e1f9f1c7b115877670c4469f917a224cabe06049a90fb887f9b2f6c94ff5c861ddcf836d1ac2030d4ad3b74e4945f8cea0594035aa84601786736c807",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/moh-0.1.0.CHANGELOG.md"
+                }
+            }
+        },
+        "onboarding": {
+            "current": {
+                "id": "onboarding",
+                "version": "1.0.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/onboarding-1.0.1.tar.gz",
+                "sha256": "638f1eaf00020b4a5997f7a9c7b756a5ea29fe0a2660dd078f1737cc6ec764fd",
+                "sig": "194a34d62ab40d5a59d080580348e84d320189eaa0f9b44fec3aa4f60f06467d4f14225e82ec253cf9fa6debd9f79d22907337a6eb5060df290a3455eb1f480c",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/onboarding-1.0.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "onboarding",
+                "version": "1.0.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/onboarding-1.0.0.tar.gz",
+                "sha256": "5b99c23e92bac6e7f8d44c402853f8c0bdd3af8fa2ec7a9163f889d3699d0fa1",
+                "sig": "7833881ed0bf1ac40494b26472d0d8fa7b40673241006a38ab3a68860ab504ad74c363a49bbcd6eba1e350cd60311226a3ee22ede570fc05ca3a40fa55e3f302",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/onboarding-1.0.0.CHANGELOG.md"
+                }
+            }
+        },
+        "outbound": {
+            "current": {
+                "id": "outbound",
+                "version": "1.0.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/outbound-1.0.1.tar.gz",
+                "sha256": "708eb42b2dca922770bb7f7e73e05ecde9c3cdbd5a3b8c543a361427c2479f45",
+                "sig": "87371f0baf552b318cb9ede1479d134765284c26d6bfcaa72defb594e48f79528d63d0f1c33bc1ad8f3617f07c21911508dc47652239b3d74383ee6cb6a6b904",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/outbound-1.0.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "outbound",
+                "version": "1.0.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/outbound-1.0.0.tar.gz",
+                "sha256": "dc3cb00c086d4471a52062a9e90cd2ad4c69fffc1e9bdd4c87ae69ae409dbb53",
+                "sig": "7542f072faab946eec10e2a22b7df2ba9731ef1ce75ebf55fdb58d5ab005929c1eca267095c9381796660be95e1e52e0d572f5c5cfa1300dc48d7a9dedfb8c03",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/outbound-1.0.0.CHANGELOG.md"
+                }
+            }
+        },
+        "paging": {
+            "current": {
+                "id": "paging",
+                "version": "0.1.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/paging-0.1.1.tar.gz",
+                "sha256": "896e2cd1e2e1a6d4615d1f9db7dc8ad13c02c8ccce774dbc9096a0b94fcdba5a",
+                "sig": "055f557a5e0282843a10c47c41f677a3f66fdee6188493b1ed03ff9b0d8dc057528b1044a6ebacd12bba509f278adee8f12847befb65a9ddbc13860dedd2a90e",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/paging-0.1.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "paging",
+                "version": "0.1.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/paging-0.1.0.tar.gz",
+                "sha256": "589f971bf828b49db4493d2f91bf72a111ae29560bf3e68768141023bbe2ceb2",
+                "sig": "e52c60485500098a49ad1acd53099b40ff51b964e4263dd6e397b3448fb54fe50aaf01a2d62a2748b0c757c709010aa2b6eba2a2ffafc0534e9f90fd5c374d01",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/paging-0.1.0.CHANGELOG.md"
+                }
+            }
+        },
+        "parking": {
+            "current": {
+                "id": "parking",
+                "version": "0.1.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/parking-0.1.1.tar.gz",
+                "sha256": "00f2bac6c357cf44d89d1a99a0c711acfe4594a3ecda9dfd8aa68979488f3d1b",
+                "sig": "4c4db55eed2b68ff43f5cfe1e0816eb3eb44f4799fe27eb52a47e4588e90207e85188fe4be4b5d56c37cda1fc1bf583c78aa1c5dc96fe1245f8ab539ccae390e",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/parking-0.1.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "parking",
+                "version": "0.1.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/parking-0.1.0.tar.gz",
+                "sha256": "0877e19dcbd04bc4b7b5be55c6d91103285809c72e64d40040a1b59829bd3fcd",
+                "sig": "2c0bf6bd71c2b94046978e78f33a8e7409bed0ac062deef059c078cd8251e111f39b0535a2ec781357b6f8188ca9cd32df1277838f6fe343a022d2d2613c240a",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/parking-0.1.0.CHANGELOG.md"
+                }
+            }
+        },
+        "portal": {
+            "current": {
+                "id": "portal",
+                "version": "1.0.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/portal-1.0.1.tar.gz",
+                "sha256": "fd61380fb8e2b6435d9c575b6933173da4bbb1a494eb6b33210e0f32ac916977",
+                "sig": "2418aa6ad7c29784dfacfeede8356b03b49866ee7168238d1f6c388c57826fdb675e3fcc6f155255d9ce26a49459af5de9a996a95bbbe4dca7d31176b2b4e009",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/portal-1.0.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "portal",
+                "version": "1.0.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/portal-1.0.0.tar.gz",
+                "sha256": "aa2a2194b60208ba103d8c4122b7c7f0b3cc9a535dd3a6b4f5b2d2a08e4e4683",
+                "sig": "a8d3cdfb801fbae77cd2f86967e211fe2d3dae64141f3b0768daf4de8296c05c9ab58122dced6a1a0d51a0384af83b2163980584af82e5e3460a9c4bab789405",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/portal-1.0.0.CHANGELOG.md"
+                }
+            }
+        },
+        "queuecommand": {
+            "current": {
+                "id": "queuecommand",
+                "version": "0.1.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/queuecommand-0.1.1.tar.gz",
+                "sha256": "f0fc501c36b3ce4ebd53194c155301ff5967db77c63e00e595d593cbff608784",
+                "sig": "48b40297ce4b49b48a48c574625f1350fc7e02951b00626e552bb4f6233d78f2649053222fc7ed1233fe3cfee5848d79b047be3c425bf9f85a531f264138c002",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/queuecommand-0.1.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "queuecommand",
+                "version": "0.1.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/queuecommand-0.1.0.tar.gz",
+                "sha256": "cf344cf708583f1e8bd3abdd276ddbb07b88f3e71cd1e1148155633994e0bf6c",
+                "sig": "7c12e91ab9caea055d841b247e7da17556fa45f78546dd07554c3bb3eba412f604cf820e28c424648decd72253b56c0ad2a1eca4061fc1c147a3afd74561810f",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/queuecommand-0.1.0.CHANGELOG.md"
+                }
+            }
+        },
+        "queuereports": {
+            "current": {
+                "id": "queuereports",
+                "version": "0.2.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/queuereports-0.2.1.tar.gz",
+                "sha256": "6b9d5ad697d1372f62e37239950dabcd89347f68ba545801f1ba35648523baff",
+                "sig": "8ca804475f797d9d8c1363ff6509c7ea522f26561adc27283648d4af03b807cedcdf3210cefd7469160f6508e21327aace7d3b5fed67529c1406b17414da0108",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/queuereports-0.2.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "queuereports",
+                "version": "0.2.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/queuereports-0.2.0.tar.gz",
+                "sha256": "1db0867d2e2c3fd5f21178321e511ca1499e61338fb91093e19dec0c2aa3f54d",
+                "sig": "c9fa7ddbcec9a9761a5a68ed6c9a84709436b4314977d98d2882d4024c26db970825f196ac1f3c3deca544708289cf8a6e74cb70420a42f4dd65260a59775600",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/queuereports-0.2.0.CHANGELOG.md"
+                }
+            }
+        },
+        "queues": {
+            "current": {
+                "id": "queues",
+                "version": "0.1.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/queues-0.1.1.tar.gz",
+                "sha256": "baab1f55d826e463fffd81d298f4de3ae0f13329bfd2bc0b792c782bab5ee250",
+                "sig": "71a2aae3a98fa5ed77baae9156721053473fa94485989d058cc4259c338b3cbca849ae3f12d598be2dab9fc48730545379b0323670e769daddb2d8d3bf286203",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/queues-0.1.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "queues",
+                "version": "0.1.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/queues-0.1.0.tar.gz",
+                "sha256": "4b0bc0870a4397ee800cd5bda2515745b7f45e85f5c14f34c42cf0b21ea97f5a",
+                "sig": "8f15bd02890e3f4e3f37d0f68d6085562228e27897814b15640fd09a15f146b534438d8c4e02fbaf821f5ee766dcd30bdf7f74e0f94852018efa61d705395304",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/queues-0.1.0.CHANGELOG.md"
+                }
+            }
+        },
+        "recordings": {
+            "current": {
+                "id": "recordings",
+                "version": "0.2.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/recordings-0.2.1.tar.gz",
+                "sha256": "bf01969409ff37b4e407b3ed5899c2f1074984f0ef4e4b350a1c52cbaab277b5",
+                "sig": "21189da20337cbacc48f743e6c39b723ec760982187acd0fe57a2230076dfb7c2a5fd924fbf25a6b5675a4426114332c927f5e71db54c79735c67c393ae9e505",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/recordings-0.2.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "recordings",
+                "version": "0.2.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/recordings-0.2.0.tar.gz",
+                "sha256": "24aa8878b1da8340b40d4f741551e8ca9edb3b972d3ff29f9c06c81d1860ef42",
+                "sig": "23e883aba908f9750009a8753cb0e8542c4596cb3211bdda49636ae814f6749f29f97cb31c39d2cf9fefd73f3c0f3c2e2ec6eb16a81501a501b431707989e302",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/recordings-0.2.0.CHANGELOG.md"
+                }
+            }
+        },
+        "ringgroups": {
+            "current": {
+                "id": "ringgroups",
+                "version": "0.1.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/ringgroups-0.1.1.tar.gz",
+                "sha256": "6ad4a93c884069a68083f01d3e6644f351f14f612fe3e5963c14130f217b9aba",
+                "sig": "188d4db03d468b97dce0fa3810489d692b31221159c0bcbd33624c6d5a6fa07848a03209e803b41e77a23b66b517398346b6658a676763433c05c43ad39fae00",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/ringgroups-0.1.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "ringgroups",
+                "version": "0.1.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/ringgroups-0.1.0.tar.gz",
+                "sha256": "06a2a33e2f193650ffda8d3c9998cebd2aa49ad7729066872cc541303c818d3a",
+                "sig": "44331b01fc2fbc106a6a55be96af6953900a6d58fa9c4d9722815969ec8f5c1e2f571d13049ed08cc36e4bee047498b8533d9cd39a8fdf66d835c849ae4c4808",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/ringgroups-0.1.0.CHANGELOG.md"
+                }
+            }
+        },
+        "settings": {
+            "current": {
+                "id": "settings",
+                "version": "1.0.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/settings-1.0.1.tar.gz",
+                "sha256": "ddc9a132e969d9ec1d964b9c86895360ed07632c914b69ba202d857c65a99a3d",
+                "sig": "2c64f4fb166412b58833dcb03d8e20ec5e43114bd1daa27b6c54e8141fc7f77e5d4c004c0aed1f627974491e9af2b392db6c2ebaf21c51f4151703bcf2c7e008",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/settings-1.0.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "settings",
+                "version": "1.0.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/settings-1.0.0.tar.gz",
+                "sha256": "340d6e04c274e728c0e04af9a0b6fad2d5ddfbe8e5a5dc17df37dcda034ffab7",
+                "sig": "72b260d5be8ee19034b86bb506744c94af6e1b9c7abcd6493b5a1c8b8fa7901d3f3e105d461d2db2d6d69ba88ff386ffb30d0c776d6deec912fde536753ac004",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/settings-1.0.0.CHANGELOG.md"
+                }
+            }
+        },
+        "sounds": {
+            "current": {
+                "id": "sounds",
+                "version": "0.2.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/sounds-0.2.1.tar.gz",
+                "sha256": "317214b00c969778275d0f604b09ffec5dbfe869a73ecc823a0b6aba19790b98",
+                "sig": "09689d54261daeb30e89c1d1978dc9d0ee71fda2236cf4892231061a472ba3ff170be1ae9d7c57ca7bad23953e6fbfd4f23a8bc81b00f448619509b495edcc0c",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/sounds-0.2.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "sounds",
+                "version": "0.2.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/sounds-0.2.0.tar.gz",
+                "sha256": "987961e284ae41597620307dbffbd835d9da1e54df1b817953b78d3324cf869a",
+                "sig": "3ca1e6b989a10cf25ff6f0c1fc5d16e80396f4e3f48afaa3d295a09cdcce526ff272221e8e5adf9c0905fb6e97b73842e426c4f84ae49d93b88cf01927e60708",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/sounds-0.2.0.CHANGELOG.md"
+                }
+            }
+        },
+        "system": {
+            "current": {
+                "id": "system",
+                "version": "1.0.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/system-1.0.1.tar.gz",
+                "sha256": "2350510a765c41bd165211bf01b453b1a649de49b6412257a73fa2b214ef9688",
+                "sig": "6e0673299baa58b10d906aea496601d75a2adab73bf4e48ece406d2ff875813878c5278e0bdb8191b6e5cf457b67de08229fe6bb1a4e2ce1aebf8f9e47d17e05",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/system-1.0.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "system",
+                "version": "1.0.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/system-1.0.0.tar.gz",
+                "sha256": "1d9b4a9018217f06dc663f03c5c05f0718328d47b54bd9f81690bc892f8ec4c0",
+                "sig": "79191923bf4b3f5da761094052da8ab21f53ab8b85c58fe3a6fb80c7d239daecb1facb0ab76eb7a8036a581a8e77902b1847b6b3a8ea3c624b8ab2b1f5671f07",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/system-1.0.0.CHANGELOG.md"
+                }
+            }
+        },
+        "systemwatch": {
+            "current": {
+                "id": "systemwatch",
+                "version": "1.0.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/systemwatch-1.0.1.tar.gz",
+                "sha256": "103664aa17712fbd0af5b5a4d9f7426ade80eb1da995461d656ce2a25a0b13ce",
+                "sig": "11ab9bca055a27cd0dc6b22743e671d0a0c033909c549a453d8b483009f809b0b5912c750ee280ee9883fc108c1e0b74210c136f322cae7aebfb6c2dc024130d",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/systemwatch-1.0.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "systemwatch",
+                "version": "1.0.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/systemwatch-1.0.0.tar.gz",
+                "sha256": "cd39c2ef56991ffaee597c0377f321323c4f5faf1afd123c827bd19df36da5c6",
+                "sig": "73c9fbfdc129648fdda20ca8787ff45af01e25d5c76d1b24e221731c75a9455547210f74e86bfa34cd244fa1cf07b8b812e06d22392c6ef1baebd4589d1eb60e",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/systemwatch-1.0.0.CHANGELOG.md"
+                }
+            }
+        },
+        "tenants": {
+            "current": {
+                "id": "tenants",
+                "version": "1.0.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/tenants-1.0.1.tar.gz",
+                "sha256": "122cefd0d0fc2ea61e0bc1983dd11c46a871e75b9a17b864efb36d4d4bf15d3b",
+                "sig": "5a8232f00016d4e090879f3fcd29c69d4a31d04179bf61454d25c9c9d16d7cbb7b11cd782206a79760d00949b038ea666e811424dee11678fdca782134fb170d",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/tenants-1.0.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "tenants",
+                "version": "1.0.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/tenants-1.0.0.tar.gz",
+                "sha256": "d0b096b757f1e3cf10646cda1f0a0bc46e89a139d89271340880d3086a1122fc",
+                "sig": "6720dbf1f893b0e7431457f93e89e06f213040829a011a747afeb82221e6eca568e1dc4cb59524eff83ea91bb2cd65cc32c3e11b09f6d87dc02d895d5d2ecb03",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/tenants-1.0.0.CHANGELOG.md"
+                }
+            }
+        },
+        "trunks": {
+            "current": {
+                "id": "trunks",
+                "version": "1.0.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/trunks-1.0.1.tar.gz",
+                "sha256": "970d2cd6b5f113a28c0f1113b31b3de85720af4ca831b85b4c9932e4e87d21ad",
+                "sig": "348be2b464df0a19aa5efbc6f1787a62ca05ed9e6b567626018a33a27614f5991fcc7675896a6f13c993efd879c5c9aedbd4ad985fae47203c6a9a87d302ff0f",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/trunks-1.0.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "trunks",
+                "version": "1.0.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/trunks-1.0.0.tar.gz",
+                "sha256": "565a1c14527b74e86390f084e417e5b844a0a380bdca281a0fbe905c380a5b7f",
+                "sig": "95e649c10fb92cc9353abbdedaa2cbc623e9a71eeb71d7bdd25e57ab8823167718e0e8adcb0f85dbec9059a3e122aa19c9d2b826370ea5b6ee95a29143fc4e0c",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/trunks-1.0.0.CHANGELOG.md"
+                }
+            }
+        },
+        "users": {
+            "current": {
+                "id": "users",
+                "version": "1.0.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/users-1.0.1.tar.gz",
+                "sha256": "42227e7b524ed382ddfd00a13baa42a6bd08b810a5c893198b4e6515b931ce7d",
+                "sig": "46529c939dd931d910be64efc1c77604d6f3299e7e49b3837605d96d671d93b5c4f29abf6ae875f074126b61da9f918de405b256d1e70e7a4e969085f84e4c0b",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/users-1.0.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "users",
+                "version": "1.0.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/users-1.0.0.tar.gz",
+                "sha256": "f05a4beb839c62a7addd17f9f5a4dba2234bbe3ba87d9e0359c9c22679cbf315",
+                "sig": "fa1ad07cf004a379640af57f33eca9cb3001560527dac295c50d53f47a0a829c391185f861fd7d342092d5f5daa503a5fb2768df07941657d6a3766d3bac9705",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/users-1.0.0.CHANGELOG.md"
+                }
+            }
+        },
+        "voicemail": {
+            "current": {
+                "id": "voicemail",
+                "version": "1.0.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/voicemail-1.0.1.tar.gz",
+                "sha256": "14f383a7e5529697439dc675b19976031a3ebbfa34bdeacaefa4684cd91f40c7",
+                "sig": "f5589496895c0eab038b1102236562e0921660a7e6826b1524a1e93b930b9a73071a1e91949ae6fb0d3d6b9f2b3293fbefa50981498a63564fa6218e5a939804",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/voicemail-1.0.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "voicemail",
+                "version": "1.0.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/voicemail-1.0.0.tar.gz",
+                "sha256": "d85fd3216b208124e2fdfe5813d3cdc845ec8e5046cbb45e45f1d89417a2c6c4",
+                "sig": "d1040e2e2c53f77f56ff0f937d2b67d5d7ec08207c239d7d39acaa870b1eadb506e2c5a92bab1007773ea0fc5698857afc942dc85f091a551d2acdaf3504b406",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/voicemail-1.0.0.CHANGELOG.md"
+                }
+            }
+        },
+        "webrtc": {
+            "current": {
+                "id": "webrtc",
+                "version": "1.0.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/webrtc-1.0.1.tar.gz",
+                "sha256": "9f8cda3b801441e050c78b095aa919ffae16ca2081ef868bde70bf42aa14be5c",
+                "sig": "48fae9a92454a68372e399a5f1e5d302f3e2f31da3f500dc01d69fe09541e5e400d6328795d6fb99efb4dd1cc2ab9a033bda19f2a41ea5649478581438f8c70b",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/webrtc-1.0.1.CHANGELOG.md"
+                }
+            },
+            "previous": {
+                "id": "webrtc",
+                "version": "1.0.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/webrtc-1.0.0.tar.gz",
+                "sha256": "b4371eae0b3f842e8b8f26758982752578407fd4e00183c360197f7ce8dfef56",
+                "sig": "de621eb87775f31e9895595f66da08bbdb50172cfdb00cc82d8d04f69a64cdda7d61286a659bbe4386d5662a2e78b09bfba2bb5f14e2ef56cfaee91e5cef6804",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/webrtc-1.0.0.CHANGELOG.md"
+                }
+            }
+        },
+        "bulk": {
+            "current": {
+                "id": "bulk",
+                "version": "0.1.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/bulk-0.1.1.tar.gz",
+                "sha256": "62c5713656ae9eea4d13490b4dd724b10648daa7c89015084da09263c1e22f71",
+                "sig": "e8adbb9bb75ac306c5ae3e39f63cd864e7345f53024ad462f128ad416a206a86c88d84816f894ad00c98ae3d11282ea544841c83eb1a79426fb5717235e0800d",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/bulk-0.1.1.CHANGELOG.md"
+                }
+            },
+            "previous": null
+        },
+        "captainai": {
+            "current": {
+                "id": "captainai",
+                "version": "0.1.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/captainai-0.1.1.tar.gz",
+                "sha256": "b3dcfbc32b8a3f524fb8a42b417c54de29e25afc9208abd45a1e4110a4c7f5fa",
+                "sig": "b92a7c5fc47e3988d120d0fd09f0a74a0a7036ba03b466d962f1d8baeded35a93d35f2458129f49a76f45d90fcfdd658f167f065f8053dfb13ab728753e05409",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/captainai-0.1.1.CHANGELOG.md"
+                }
+            },
+            "previous": null
+        },
+        "vault": {
+            "current": {
+                "id": "vault",
+                "version": "0.1.1",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/vault-0.1.1.tar.gz",
+                "sha256": "477400d47a6439ad71c00d0d28f89618e330a7f3b9b6892637f1dda77b0985ff",
+                "sig": "3e7b8cc359deb588b2694bb6977c4a131f95fa2a948cf34c8414af6091f2d3ba11a93219a8881a521080ceda3554ab6db48550a767d9d3bd3d3f31ba44960903",
+                "min_core_version": "1.0.0",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/vault-0.1.1.CHANGELOG.md"
+                }
+            },
+            "previous": null
+        },
+        "captainremind": {
+            "current": {
+                "id": "captainremind",
+                "version": "0.1.0",
+                "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/captainremind-0.1.0.tar.gz",
+                "sha256": "84e6badb15c1b4a99faa340978a2642ff3c77f391bd2abaf25eb13177b322ed1",
+                "sig": "d2167b1c6ae4fa385deb59bc7c39f93ccf0c849eb627d266d7f39e1007585b7a995017d0da3dbdf47b831a053c0a33203677a221d8a4ba9b0a2c7a1bf9d84b0e",
+                "min_core_version": "1.0.1",
+                "min_agent_version": "1.0.0",
+                "changelog": {
+                    "summary": "Initial channel package.",
+                    "added": [],
+                    "fixed": [],
+                    "breaking": [],
+                    "url": "https://raw.githubusercontent.com/captainpbx/captainpbx-distro/master/out/captainremind-0.1.0.CHANGELOG.md"
+                },
+                "name": "Captain Remind",
+                "description": "Automated reminder calls with keypad replies, a staff worklist and Reminder Analytics.",
+                "depends": [
+                    "tenants",
+                    "asterisk",
+                    "extensions",
+                    "outbound",
+                    "sounds"
+                ]
+            },
+            "previous": null
+        }
+    }
+}

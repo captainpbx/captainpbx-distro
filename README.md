@@ -15,7 +15,7 @@
 
 > **CaptainPBX** is a modern, security-first telecommunications control plane and Debian-based appliance that treats voice communication as a software product—decoupling business logic, web APIs, and system administration from media execution.
 
-**Download:** the installer image and first-boot steps are in [RELEASES.md](RELEASES.md). Bugs, feature requests, and sponsorship notes are in [captainpbx-issues](https://github.com/captainpbx/captainpbx-issues).
+**Download:** the installer image and first-boot steps are in [RELEASES.md](RELEASES.md). Signed module packages for Captain Update Center are in [CHANNEL.md](CHANNEL.md). Bugs, feature requests, and sponsorship notes are in [captainpbx-issues](https://github.com/captainpbx/captainpbx-issues).
 
 **Contact:** [crew@captainpbx.com](mailto:crew@captainpbx.com).
 
