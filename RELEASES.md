@@ -6,14 +6,14 @@ This repository publishes the CaptainPBX installer. The image installs a ready-t
 
 | | |
 | --- | --- |
-| File | [CaptainPBX-iso-v1.0.0.20261105120958.iso](https://sourceforge.net/projects/captainpbx/files/CaptainPBX-iso-v1.0.0.20261105120958.iso/download) |
-| Size | 2.0 GB (2,088,960,000 bytes) |
-| SHA256 | `a03a4763764dab2de91cd488e09b774b2cb46aa9b4247c62483d2900b247cb26` |
+| File | [CaptainPBX-iso-v1.1.0.20261222134026.iso](https://sourceforge.net/projects/captainpbx/files/CaptainPBX-iso-v1.1.0.20261222134026.iso/download) |
+| Size | 2.0 GB (2,091,008,000 bytes) |
+| SHA256 | `0bacc85f8c399cc15ea493a1815d43c57fabd1a0c3a61a5860593b7a224bde0f` |
 
 The image is published on SourceForge. Check the checksum after download.
 
 ```bash
-sha256sum CaptainPBX-iso-v1.0.0.20261105120958.iso
+sha256sum CaptainPBX-iso-v1.1.0.20261222134026.iso
 ```
 
 ## What you need
