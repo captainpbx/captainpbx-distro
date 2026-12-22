@@ -62,9 +62,16 @@ Connect other software to this organization.
 - [Captain Connect](captain-connect.md) — Connect an app to live calls: events, click-to-call, caller lookup, screen pop and live call audio.
 ## Captain AI
 
-Transcription activity for the organization you have open.
+Voice agents and transcription for the organization you have open.
 
-- [Activity](captain-ai-activity.md) — Transcription and other Captain AI work for this organization.
+- [Voice agents](voice-agents.md) — An AI agent that answers calls, takes messages, or connects the caller to a person.
+- [Transcription](captain-ai-activity.md) — Calls and voicemail turned into text you can read, search and play.
+## Captain Apps
+
+Ready-made apps built on top of the phone system.
+
+- [Captain Remind](captain-remind.md) — Reminder calls. People press a key to confirm, cancel or ask for a new time.
+- [Captain Code](captain-code.md) — Emergency codes. Staff dial a number to alert the speakers and the response team.
 ## Insights
 
 Reports you can read, filter, and export.
@@ -86,15 +93,20 @@ Settings for the whole appliance: organizations, sign-in, and SIP.
 - [Browser phone](browser-phone.md) — Place and answer calls from a browser, without a desk phone.
 - [Captain Auth](captain-auth.md) — How people sign in on the web, including a second factor.
 - [Settings](settings.md) — Appliance-wide preferences, such as the name and time defaults.
+## Captain Forge
+
+Your own Asterisk settings, scripts and dialplan.
+
+- [Captain Forge](captain-forge.md) — Add your own settings and scripts, tested before they go live, without changing the CaptainPBX files.
 ## System
 
 Security, backups, certificates, and updates for this machine.
 
 - [Captain Shield](captain-shield.md) — Who may reach this appliance: the admin website, SSH, and SIP phones.
 - [Captain Audit](captain-audit.md) — A history of who changed what. Passwords are not written in the history.
-- [Captain Vault](captain-vault.md) — Encrypted backups of this appliance.
+- [Captain Vault](captain-vault.md) — Backups of this appliance, and how to restore them.
 - [Captain Bulk](captain-bulk.md) — Add many extensions or people from one list, instead of one at a time.
-- [Captain AI](captain-ai.md) — Turn transcription on for the appliance, and choose how it is allowed to run.
+- [Captain AI](captain-ai.md) — Connect an AI vendor, and choose which organizations may use transcription and voice agents.
 - [Captain Bridge](captain-bridge.md) — Tasks that belong to the machine itself, such as its network address.
 - [Captain Trust](captain-trust.md) — The HTTPS certificate the browser checks when people open CaptainPBX.
 - [Captain Update Center](update-center.md) — See what is installed, and apply updates.
